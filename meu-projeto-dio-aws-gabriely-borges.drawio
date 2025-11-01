@@ -1,0 +1,37 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36" version="28.2.8">
+  <diagram name="Página-1" id="HlhyDubaze-uUKg5mnSH">
+    <mxGraphModel dx="1869" dy="562" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="DKDFNQg2kYidpD1L6c52-14" value="" style="group" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="80" y="190" width="680" height="381.5" as="geometry" />
+        </mxCell>
+        <mxCell id="DKDFNQg2kYidpD1L6c52-1" value="S3 - Armazenamento de dados" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.s3;fillColor=#E05243;gradientColor=none;" vertex="1" parent="DKDFNQg2kYidpD1L6c52-14">
+          <mxGeometry x="510" width="76.5" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="DKDFNQg2kYidpD1L6c52-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;flowAnimation=1;dashed=1;" edge="1" parent="DKDFNQg2kYidpD1L6c52-14" source="DKDFNQg2kYidpD1L6c52-2" target="DKDFNQg2kYidpD1L6c52-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DKDFNQg2kYidpD1L6c52-2" value="Lambda - Processa automaticamente os arquivos do S3" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.lambda;fillColor=#F58534;gradientColor=none;" vertex="1" parent="DKDFNQg2kYidpD1L6c52-14">
+          <mxGeometry width="76.5" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="DKDFNQg2kYidpD1L6c52-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;flowAnimation=1;" edge="1" parent="DKDFNQg2kYidpD1L6c52-14" source="DKDFNQg2kYidpD1L6c52-1" target="DKDFNQg2kYidpD1L6c52-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DKDFNQg2kYidpD1L6c52-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;dashed=1;flowAnimation=1;" edge="1" parent="DKDFNQg2kYidpD1L6c52-14" source="DKDFNQg2kYidpD1L6c52-4" target="DKDFNQg2kYidpD1L6c52-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DKDFNQg2kYidpD1L6c52-4" value="&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;EC2 - Servidor de aplicação&lt;/span&gt;" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.ec2;fillColor=#F58534;gradientColor=none;" vertex="1" parent="DKDFNQg2kYidpD1L6c52-14">
+          <mxGeometry y="210" width="76.5" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="DKDFNQg2kYidpD1L6c52-5" value="&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;EBS - Armazenamento persistente da EC2&lt;/span&gt;" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.volume;fillColor=#E05243;gradientColor=none;" vertex="1" parent="DKDFNQg2kYidpD1L6c52-14">
+          <mxGeometry x="320" y="219" width="52.5" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="DKDFNQg2kYidpD1L6c52-13" value="Ambiente AWS&amp;nbsp;" style="sketch=0;outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_aws_cloud;strokeColor=#AAB7B8;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#AAB7B8;dashed=0;" vertex="1" parent="DKDFNQg2kYidpD1L6c52-14">
+          <mxGeometry x="-130" y="-80" width="810" height="460" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
